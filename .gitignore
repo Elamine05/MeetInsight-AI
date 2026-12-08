@@ -1,0 +1,28 @@
+# Environnement virtuel
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Configuration locale et secrets
+.env
+.streamlit/secrets.toml
+
+# Modèles et caches
+models/
+.cache/
+*.gguf
+*.safetensors
+
+# Données confidentielles
+data/private/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
