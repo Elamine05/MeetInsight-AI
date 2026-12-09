@@ -1,0 +1,58 @@
+{
+    "texte_nettoye": "Mohamed : Nous devons organiser la phase de test de notre application.\nYassine : Le développement des fonctionnalités principales est terminé.\nSara : Il reste quelques erreurs dans l'interface.\nMohamed : Nous validons le lancement des tests pour samedi.\nYassine : Je préparerai les scénarios de test avant vendredi.\nSara : Je vais corriger les erreurs de l'interface.\nMohamed : Très bien, nous retenons cette organisation.",
+    "nombre_segments": 7,
+    "nombre_chunks": 1,
+    "segments": [
+        {
+            "id": "S001",
+            "intervenant": "Mohamed",
+            "texte": "Nous devons organiser la phase de test de notre application."
+        },
+        {
+            "id": "S002",
+            "intervenant": "Yassine",
+            "texte": "Le développement des fonctionnalités principales est terminé."
+        },
+        {
+            "id": "S003",
+            "intervenant": "Sara",
+            "texte": "Il reste quelques erreurs dans l'interface."
+        },
+        {
+            "id": "S004",
+            "intervenant": "Mohamed",
+            "texte": "Nous validons le lancement des tests pour samedi."
+        },
+        {
+            "id": "S005",
+            "intervenant": "Yassine",
+            "texte": "Je préparerai les scénarios de test avant vendredi."
+        },
+        {
+            "id": "S006",
+            "intervenant": "Sara",
+            "texte": "Je vais corriger les erreurs de l'interface."
+        },
+        {
+            "id": "S007",
+            "intervenant": "Mohamed",
+            "texte": "Très bien, nous retenons cette organisation."
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "segment_ids": [
+                "S001",
+                "S002",
+                "S003",
+                "S004",
+                "S005",
+                "S006",
+                "S007"
+            ],
+            "texte": "[S001] Mohamed : Nous devons organiser la phase de test de notre application.\n[S002] Yassine : Le développement des fonctionnalités principales est terminé.\n[S003] Sara : Il reste quelques erreurs dans l'interface.\n[S004] Mohamed : Nous validons le lancement des tests pour samedi.\n[S005] Yassine : Je préparerai les scénarios de test avant vendredi.\n[S006] Sara : Je vais corriger les erreurs de l'interface.\n[S007] Mohamed : Très bien, nous retenons cette organisation."
+        }
+    ],
+    "id": "reunion_001"
+}

@@ -52,9 +52,9 @@ THINKING = False
 # PARAMETRES DE SEGMENTATION
 # ==========================================
 
-CHUNK_SIZE = 2000
+CHUNK_SIZE = 1000
 
-CHUNK_OVERLAP = 200
+CHUNK_OVERLAP = 100
 
 
 # ==========================================

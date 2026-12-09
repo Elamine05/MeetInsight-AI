@@ -1,0 +1,94 @@
+{
+    "texte_nettoye": "Salma : Nous avions initialement prévu la livraison pour le 10 décembre.\nOmar : Les tests de sécurité ne sont pas terminés.\nLina : Il faudrait au moins trois jours supplémentaires.\nSalma : Décidons provisoirement de reporter au 13 décembre.\nOmar : Le client n'est pas disponible le 13.\nLina : Le 15 décembre serait plus adapté.\nSalma : Très bien, décision finale, la livraison aura lieu le 15 décembre.\nSalma : La date du 13 décembre est annulée.\nOmar : Je terminerai les tests de sécurité avant le 12 décembre.\nLina : Je devais mettre à jour la documentation avant le 11.\nSalma : Je te propose plutôt le 14 décembre.\nLina : D'accord, je terminerai la documentation avant le 14 décembre.\nSalma : Je contacterai le client aujourd'hui.",
+    "nombre_segments": 13,
+    "nombre_chunks": 1,
+    "segments": [
+        {
+            "id": "S001",
+            "intervenant": "Salma",
+            "texte": "Nous avions initialement prévu la livraison pour le 10 décembre."
+        },
+        {
+            "id": "S002",
+            "intervenant": "Omar",
+            "texte": "Les tests de sécurité ne sont pas terminés."
+        },
+        {
+            "id": "S003",
+            "intervenant": "Lina",
+            "texte": "Il faudrait au moins trois jours supplémentaires."
+        },
+        {
+            "id": "S004",
+            "intervenant": "Salma",
+            "texte": "Décidons provisoirement de reporter au 13 décembre."
+        },
+        {
+            "id": "S005",
+            "intervenant": "Omar",
+            "texte": "Le client n'est pas disponible le 13."
+        },
+        {
+            "id": "S006",
+            "intervenant": "Lina",
+            "texte": "Le 15 décembre serait plus adapté."
+        },
+        {
+            "id": "S007",
+            "intervenant": "Salma",
+            "texte": "Très bien, décision finale, la livraison aura lieu le 15 décembre."
+        },
+        {
+            "id": "S008",
+            "intervenant": "Salma",
+            "texte": "La date du 13 décembre est annulée."
+        },
+        {
+            "id": "S009",
+            "intervenant": "Omar",
+            "texte": "Je terminerai les tests de sécurité avant le 12 décembre."
+        },
+        {
+            "id": "S010",
+            "intervenant": "Lina",
+            "texte": "Je devais mettre à jour la documentation avant le 11."
+        },
+        {
+            "id": "S011",
+            "intervenant": "Salma",
+            "texte": "Je te propose plutôt le 14 décembre."
+        },
+        {
+            "id": "S012",
+            "intervenant": "Lina",
+            "texte": "D'accord, je terminerai la documentation avant le 14 décembre."
+        },
+        {
+            "id": "S013",
+            "intervenant": "Salma",
+            "texte": "Je contacterai le client aujourd'hui."
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "segment_ids": [
+                "S001",
+                "S002",
+                "S003",
+                "S004",
+                "S005",
+                "S006",
+                "S007",
+                "S008",
+                "S009",
+                "S010",
+                "S011",
+                "S012",
+                "S013"
+            ],
+            "texte": "[S001] Salma : Nous avions initialement prévu la livraison pour le 10 décembre.\n[S002] Omar : Les tests de sécurité ne sont pas terminés.\n[S003] Lina : Il faudrait au moins trois jours supplémentaires.\n[S004] Salma : Décidons provisoirement de reporter au 13 décembre.\n[S005] Omar : Le client n'est pas disponible le 13.\n[S006] Lina : Le 15 décembre serait plus adapté.\n[S007] Salma : Très bien, décision finale, la livraison aura lieu le 15 décembre.\n[S008] Salma : La date du 13 décembre est annulée.\n[S009] Omar : Je terminerai les tests de sécurité avant le 12 décembre.\n[S010] Lina : Je devais mettre à jour la documentation avant le 11.\n[S011] Salma : Je te propose plutôt le 14 décembre.\n[S012] Lina : D'accord, je terminerai la documentation avant le 14 décembre.\n[S013] Salma : Je contacterai le client aujourd'hui."
+        }
+    ],
+    "id": "reunion_008"
+}

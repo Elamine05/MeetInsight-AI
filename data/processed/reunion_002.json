@@ -1,0 +1,52 @@
+{
+    "texte_nettoye": "Nadia : Nous devons organiser une formation Python pour les nouveaux employés.\nKarim : La salle est disponible mardi prochain.\nNadia : Nous confirmons donc la formation pour mardi prochain.\nAmine : Je préparerai les supports pédagogiques avant lundi.\nKarim : Je vais réserver la salle aujourd'hui.\nNadia : Merci, nous pouvons clôturer la réunion.",
+    "nombre_segments": 6,
+    "nombre_chunks": 1,
+    "segments": [
+        {
+            "id": "S001",
+            "intervenant": "Nadia",
+            "texte": "Nous devons organiser une formation Python pour les nouveaux employés."
+        },
+        {
+            "id": "S002",
+            "intervenant": "Karim",
+            "texte": "La salle est disponible mardi prochain."
+        },
+        {
+            "id": "S003",
+            "intervenant": "Nadia",
+            "texte": "Nous confirmons donc la formation pour mardi prochain."
+        },
+        {
+            "id": "S004",
+            "intervenant": "Amine",
+            "texte": "Je préparerai les supports pédagogiques avant lundi."
+        },
+        {
+            "id": "S005",
+            "intervenant": "Karim",
+            "texte": "Je vais réserver la salle aujourd'hui."
+        },
+        {
+            "id": "S006",
+            "intervenant": "Nadia",
+            "texte": "Merci, nous pouvons clôturer la réunion."
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "segment_ids": [
+                "S001",
+                "S002",
+                "S003",
+                "S004",
+                "S005",
+                "S006"
+            ],
+            "texte": "[S001] Nadia : Nous devons organiser une formation Python pour les nouveaux employés.\n[S002] Karim : La salle est disponible mardi prochain.\n[S003] Nadia : Nous confirmons donc la formation pour mardi prochain.\n[S004] Amine : Je préparerai les supports pédagogiques avant lundi.\n[S005] Karim : Je vais réserver la salle aujourd'hui.\n[S006] Nadia : Merci, nous pouvons clôturer la réunion."
+        }
+    ],
+    "id": "reunion_002"
+}

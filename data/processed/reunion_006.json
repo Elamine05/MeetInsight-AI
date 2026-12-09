@@ -1,0 +1,70 @@
+{
+    "texte_nettoye": "Karim : Le serveur interne présente des ralentissements.\nRania : Les utilisateurs signalent surtout des problèmes le matin.\nKarim : Je propose un arrêt de maintenance samedi.\nYoussef : Cela évitera de perturber les utilisateurs.\nRania : Nous validons la maintenance pour samedi.\nKarim : Je réaliserai la sauvegarde complète vendredi soir.\nYoussef : Je vérifierai les journaux système avant jeudi.\nRania : Je vais informer les utilisateurs avant vendredi.\nKarim : Le remplacement du serveur reste une possibilité, mais rien n'est décidé.",
+    "nombre_segments": 9,
+    "nombre_chunks": 1,
+    "segments": [
+        {
+            "id": "S001",
+            "intervenant": "Karim",
+            "texte": "Le serveur interne présente des ralentissements."
+        },
+        {
+            "id": "S002",
+            "intervenant": "Rania",
+            "texte": "Les utilisateurs signalent surtout des problèmes le matin."
+        },
+        {
+            "id": "S003",
+            "intervenant": "Karim",
+            "texte": "Je propose un arrêt de maintenance samedi."
+        },
+        {
+            "id": "S004",
+            "intervenant": "Youssef",
+            "texte": "Cela évitera de perturber les utilisateurs."
+        },
+        {
+            "id": "S005",
+            "intervenant": "Rania",
+            "texte": "Nous validons la maintenance pour samedi."
+        },
+        {
+            "id": "S006",
+            "intervenant": "Karim",
+            "texte": "Je réaliserai la sauvegarde complète vendredi soir."
+        },
+        {
+            "id": "S007",
+            "intervenant": "Youssef",
+            "texte": "Je vérifierai les journaux système avant jeudi."
+        },
+        {
+            "id": "S008",
+            "intervenant": "Rania",
+            "texte": "Je vais informer les utilisateurs avant vendredi."
+        },
+        {
+            "id": "S009",
+            "intervenant": "Karim",
+            "texte": "Le remplacement du serveur reste une possibilité, mais rien n'est décidé."
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "segment_ids": [
+                "S001",
+                "S002",
+                "S003",
+                "S004",
+                "S005",
+                "S006",
+                "S007",
+                "S008",
+                "S009"
+            ],
+            "texte": "[S001] Karim : Le serveur interne présente des ralentissements.\n[S002] Rania : Les utilisateurs signalent surtout des problèmes le matin.\n[S003] Karim : Je propose un arrêt de maintenance samedi.\n[S004] Youssef : Cela évitera de perturber les utilisateurs.\n[S005] Rania : Nous validons la maintenance pour samedi.\n[S006] Karim : Je réaliserai la sauvegarde complète vendredi soir.\n[S007] Youssef : Je vérifierai les journaux système avant jeudi.\n[S008] Rania : Je vais informer les utilisateurs avant vendredi.\n[S009] Karim : Le remplacement du serveur reste une possibilité, mais rien n'est décidé."
+        }
+    ],
+    "id": "reunion_006"
+}

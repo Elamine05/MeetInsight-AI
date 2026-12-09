@@ -1,0 +1,94 @@
+{
+    "texte_nettoye": "Mohamed : Plusieurs utilisateurs ne peuvent plus accéder à l'application.\nSara : Le problème est apparu après la dernière mise à jour.\nYassine : Je pense que la base de données est responsable.\nSara : Nous n'avons pas encore de preuve.\nMohamed : Il faut suspendre les nouveaux déploiements.\nYassine : Je propose plutôt de redémarrer immédiatement tous les services.\nSara : Ce serait risqué avant la sauvegarde.\nMohamed : D'accord, nous confirmons la suspension des déploiements.\nMohamed : Aucun redémarrage général ne sera effectué avant le diagnostic.\nYassine : Je vais analyser les journaux avant 15 heures.\nSara : Je préparerai une sauvegarde avant 14 heures.\nMohamed : Il faudra également rédiger un rapport d'incident.\nSara : Nous n'avons pas encore désigné son responsable.",
+    "nombre_segments": 13,
+    "nombre_chunks": 1,
+    "segments": [
+        {
+            "id": "S001",
+            "intervenant": "Mohamed",
+            "texte": "Plusieurs utilisateurs ne peuvent plus accéder à l'application."
+        },
+        {
+            "id": "S002",
+            "intervenant": "Sara",
+            "texte": "Le problème est apparu après la dernière mise à jour."
+        },
+        {
+            "id": "S003",
+            "intervenant": "Yassine",
+            "texte": "Je pense que la base de données est responsable."
+        },
+        {
+            "id": "S004",
+            "intervenant": "Sara",
+            "texte": "Nous n'avons pas encore de preuve."
+        },
+        {
+            "id": "S005",
+            "intervenant": "Mohamed",
+            "texte": "Il faut suspendre les nouveaux déploiements."
+        },
+        {
+            "id": "S006",
+            "intervenant": "Yassine",
+            "texte": "Je propose plutôt de redémarrer immédiatement tous les services."
+        },
+        {
+            "id": "S007",
+            "intervenant": "Sara",
+            "texte": "Ce serait risqué avant la sauvegarde."
+        },
+        {
+            "id": "S008",
+            "intervenant": "Mohamed",
+            "texte": "D'accord, nous confirmons la suspension des déploiements."
+        },
+        {
+            "id": "S009",
+            "intervenant": "Mohamed",
+            "texte": "Aucun redémarrage général ne sera effectué avant le diagnostic."
+        },
+        {
+            "id": "S010",
+            "intervenant": "Yassine",
+            "texte": "Je vais analyser les journaux avant 15 heures."
+        },
+        {
+            "id": "S011",
+            "intervenant": "Sara",
+            "texte": "Je préparerai une sauvegarde avant 14 heures."
+        },
+        {
+            "id": "S012",
+            "intervenant": "Mohamed",
+            "texte": "Il faudra également rédiger un rapport d'incident."
+        },
+        {
+            "id": "S013",
+            "intervenant": "Sara",
+            "texte": "Nous n'avons pas encore désigné son responsable."
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "segment_ids": [
+                "S001",
+                "S002",
+                "S003",
+                "S004",
+                "S005",
+                "S006",
+                "S007",
+                "S008",
+                "S009",
+                "S010",
+                "S011",
+                "S012",
+                "S013"
+            ],
+            "texte": "[S001] Mohamed : Plusieurs utilisateurs ne peuvent plus accéder à l'application.\n[S002] Sara : Le problème est apparu après la dernière mise à jour.\n[S003] Yassine : Je pense que la base de données est responsable.\n[S004] Sara : Nous n'avons pas encore de preuve.\n[S005] Mohamed : Il faut suspendre les nouveaux déploiements.\n[S006] Yassine : Je propose plutôt de redémarrer immédiatement tous les services.\n[S007] Sara : Ce serait risqué avant la sauvegarde.\n[S008] Mohamed : D'accord, nous confirmons la suspension des déploiements.\n[S009] Mohamed : Aucun redémarrage général ne sera effectué avant le diagnostic.\n[S010] Yassine : Je vais analyser les journaux avant 15 heures.\n[S011] Sara : Je préparerai une sauvegarde avant 14 heures.\n[S012] Mohamed : Il faudra également rédiger un rapport d'incident.\n[S013] Sara : Nous n'avons pas encore désigné son responsable."
+        }
+    ],
+    "id": "reunion_007"
+}

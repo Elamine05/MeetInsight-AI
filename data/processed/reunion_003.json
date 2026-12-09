@@ -1,0 +1,52 @@
+{
+    "texte_nettoye": "Salma : La présentation du projet doit être préparée.\nOmar : Je propose une durée de quinze minutes.\nSalma : D'accord, nous retenons une présentation de quinze minutes.\nLina : Je préparerai les diapositives avant mercredi.\nOmar : Je réaliserai la démonstration vendredi.\nSalma : Il faudra également prévoir une répétition générale.",
+    "nombre_segments": 6,
+    "nombre_chunks": 1,
+    "segments": [
+        {
+            "id": "S001",
+            "intervenant": "Salma",
+            "texte": "La présentation du projet doit être préparée."
+        },
+        {
+            "id": "S002",
+            "intervenant": "Omar",
+            "texte": "Je propose une durée de quinze minutes."
+        },
+        {
+            "id": "S003",
+            "intervenant": "Salma",
+            "texte": "D'accord, nous retenons une présentation de quinze minutes."
+        },
+        {
+            "id": "S004",
+            "intervenant": "Lina",
+            "texte": "Je préparerai les diapositives avant mercredi."
+        },
+        {
+            "id": "S005",
+            "intervenant": "Omar",
+            "texte": "Je réaliserai la démonstration vendredi."
+        },
+        {
+            "id": "S006",
+            "intervenant": "Salma",
+            "texte": "Il faudra également prévoir une répétition générale."
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "segment_ids": [
+                "S001",
+                "S002",
+                "S003",
+                "S004",
+                "S005",
+                "S006"
+            ],
+            "texte": "[S001] Salma : La présentation du projet doit être préparée.\n[S002] Omar : Je propose une durée de quinze minutes.\n[S003] Salma : D'accord, nous retenons une présentation de quinze minutes.\n[S004] Lina : Je préparerai les diapositives avant mercredi.\n[S005] Omar : Je réaliserai la démonstration vendredi.\n[S006] Salma : Il faudra également prévoir une répétition générale."
+        }
+    ],
+    "id": "reunion_003"
+}

@@ -1,0 +1,76 @@
+{
+    "texte_nettoye": "Imane : Nous devons choisir le canal principal de notre campagne.\nMehdi : Je propose de lancer une campagne à la télévision.\nImane : Le budget ne permet pas cette option.\nSofia : Les réseaux sociaux seraient plus accessibles.\nMehdi : Nous pouvons commencer avec Instagram et LinkedIn.\nImane : D'accord, nous validons Instagram et LinkedIn uniquement.\nSofia : Je préparerai les visuels avant jeudi.\nMehdi : Je rédigerai les publications avant vendredi.\nImane : Nous ne lançons pas encore de campagne payante.\nSofia : Très bien, nous commencerons avec les publications organiques.",
+    "nombre_segments": 10,
+    "nombre_chunks": 1,
+    "segments": [
+        {
+            "id": "S001",
+            "intervenant": "Imane",
+            "texte": "Nous devons choisir le canal principal de notre campagne."
+        },
+        {
+            "id": "S002",
+            "intervenant": "Mehdi",
+            "texte": "Je propose de lancer une campagne à la télévision."
+        },
+        {
+            "id": "S003",
+            "intervenant": "Imane",
+            "texte": "Le budget ne permet pas cette option."
+        },
+        {
+            "id": "S004",
+            "intervenant": "Sofia",
+            "texte": "Les réseaux sociaux seraient plus accessibles."
+        },
+        {
+            "id": "S005",
+            "intervenant": "Mehdi",
+            "texte": "Nous pouvons commencer avec Instagram et LinkedIn."
+        },
+        {
+            "id": "S006",
+            "intervenant": "Imane",
+            "texte": "D'accord, nous validons Instagram et LinkedIn uniquement."
+        },
+        {
+            "id": "S007",
+            "intervenant": "Sofia",
+            "texte": "Je préparerai les visuels avant jeudi."
+        },
+        {
+            "id": "S008",
+            "intervenant": "Mehdi",
+            "texte": "Je rédigerai les publications avant vendredi."
+        },
+        {
+            "id": "S009",
+            "intervenant": "Imane",
+            "texte": "Nous ne lançons pas encore de campagne payante."
+        },
+        {
+            "id": "S010",
+            "intervenant": "Sofia",
+            "texte": "Très bien, nous commencerons avec les publications organiques."
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "segment_ids": [
+                "S001",
+                "S002",
+                "S003",
+                "S004",
+                "S005",
+                "S006",
+                "S007",
+                "S008",
+                "S009",
+                "S010"
+            ],
+            "texte": "[S001] Imane : Nous devons choisir le canal principal de notre campagne.\n[S002] Mehdi : Je propose de lancer une campagne à la télévision.\n[S003] Imane : Le budget ne permet pas cette option.\n[S004] Sofia : Les réseaux sociaux seraient plus accessibles.\n[S005] Mehdi : Nous pouvons commencer avec Instagram et LinkedIn.\n[S006] Imane : D'accord, nous validons Instagram et LinkedIn uniquement.\n[S007] Sofia : Je préparerai les visuels avant jeudi.\n[S008] Mehdi : Je rédigerai les publications avant vendredi.\n[S009] Imane : Nous ne lançons pas encore de campagne payante.\n[S010] Sofia : Très bien, nous commencerons avec les publications organiques."
+        }
+    ],
+    "id": "reunion_004"
+}

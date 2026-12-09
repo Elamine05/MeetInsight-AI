@@ -1,0 +1,70 @@
+{
+    "texte_nettoye": "Imane : Cette réunion est uniquement destinée à partager des informations.\nOmar : Le projet est actuellement dans sa phase d'analyse.\nLina : Les résultats préliminaires semblent encourageants.\nOmar : Nous pourrions envisager une nouvelle interface.\nImane : C'est une possibilité, mais nous ne prenons aucune décision aujourd'hui.\nLina : Le calendrier pourrait également être modifié.\nImane : Ce point reste ouvert à la discussion.\nOmar : Aucune nouvelle tâche n'est attribuée pendant cette réunion.\nImane : Merci pour les informations, la réunion est terminée.",
+    "nombre_segments": 9,
+    "nombre_chunks": 1,
+    "segments": [
+        {
+            "id": "S001",
+            "intervenant": "Imane",
+            "texte": "Cette réunion est uniquement destinée à partager des informations."
+        },
+        {
+            "id": "S002",
+            "intervenant": "Omar",
+            "texte": "Le projet est actuellement dans sa phase d'analyse."
+        },
+        {
+            "id": "S003",
+            "intervenant": "Lina",
+            "texte": "Les résultats préliminaires semblent encourageants."
+        },
+        {
+            "id": "S004",
+            "intervenant": "Omar",
+            "texte": "Nous pourrions envisager une nouvelle interface."
+        },
+        {
+            "id": "S005",
+            "intervenant": "Imane",
+            "texte": "C'est une possibilité, mais nous ne prenons aucune décision aujourd'hui."
+        },
+        {
+            "id": "S006",
+            "intervenant": "Lina",
+            "texte": "Le calendrier pourrait également être modifié."
+        },
+        {
+            "id": "S007",
+            "intervenant": "Imane",
+            "texte": "Ce point reste ouvert à la discussion."
+        },
+        {
+            "id": "S008",
+            "intervenant": "Omar",
+            "texte": "Aucune nouvelle tâche n'est attribuée pendant cette réunion."
+        },
+        {
+            "id": "S009",
+            "intervenant": "Imane",
+            "texte": "Merci pour les informations, la réunion est terminée."
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "segment_ids": [
+                "S001",
+                "S002",
+                "S003",
+                "S004",
+                "S005",
+                "S006",
+                "S007",
+                "S008",
+                "S009"
+            ],
+            "texte": "[S001] Imane : Cette réunion est uniquement destinée à partager des informations.\n[S002] Omar : Le projet est actuellement dans sa phase d'analyse.\n[S003] Lina : Les résultats préliminaires semblent encourageants.\n[S004] Omar : Nous pourrions envisager une nouvelle interface.\n[S005] Imane : C'est une possibilité, mais nous ne prenons aucune décision aujourd'hui.\n[S006] Lina : Le calendrier pourrait également être modifié.\n[S007] Imane : Ce point reste ouvert à la discussion.\n[S008] Omar : Aucune nouvelle tâche n'est attribuée pendant cette réunion.\n[S009] Imane : Merci pour les informations, la réunion est terminée."
+        }
+    ],
+    "id": "reunion_010"
+}

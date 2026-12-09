@@ -1,0 +1,70 @@
+{
+    "texte_nettoye": "Nadia : Nous avons reçu plusieurs candidatures pour les stages.\nAmine : Je propose de recruter quatre stagiaires.\nHassan : Nous ne disposons que de deux postes disponibles.\nNadia : Nous validons donc le recrutement de deux stagiaires.\nAmine : Je sélectionnerai les CV avant lundi.\nHassan : Je préparerai les questions techniques.\nNadia : Les entretiens auront lieu mercredi, c'est confirmé.\nAmine : Il faudra aussi informer les candidats retenus.\nHassan : Je ne peux pas encore confirmer qui s'en chargera.",
+    "nombre_segments": 9,
+    "nombre_chunks": 1,
+    "segments": [
+        {
+            "id": "S001",
+            "intervenant": "Nadia",
+            "texte": "Nous avons reçu plusieurs candidatures pour les stages."
+        },
+        {
+            "id": "S002",
+            "intervenant": "Amine",
+            "texte": "Je propose de recruter quatre stagiaires."
+        },
+        {
+            "id": "S003",
+            "intervenant": "Hassan",
+            "texte": "Nous ne disposons que de deux postes disponibles."
+        },
+        {
+            "id": "S004",
+            "intervenant": "Nadia",
+            "texte": "Nous validons donc le recrutement de deux stagiaires."
+        },
+        {
+            "id": "S005",
+            "intervenant": "Amine",
+            "texte": "Je sélectionnerai les CV avant lundi."
+        },
+        {
+            "id": "S006",
+            "intervenant": "Hassan",
+            "texte": "Je préparerai les questions techniques."
+        },
+        {
+            "id": "S007",
+            "intervenant": "Nadia",
+            "texte": "Les entretiens auront lieu mercredi, c'est confirmé."
+        },
+        {
+            "id": "S008",
+            "intervenant": "Amine",
+            "texte": "Il faudra aussi informer les candidats retenus."
+        },
+        {
+            "id": "S009",
+            "intervenant": "Hassan",
+            "texte": "Je ne peux pas encore confirmer qui s'en chargera."
+        }
+    ],
+    "chunks": [
+        {
+            "id": "C001",
+            "segment_ids": [
+                "S001",
+                "S002",
+                "S003",
+                "S004",
+                "S005",
+                "S006",
+                "S007",
+                "S008",
+                "S009"
+            ],
+            "texte": "[S001] Nadia : Nous avons reçu plusieurs candidatures pour les stages.\n[S002] Amine : Je propose de recruter quatre stagiaires.\n[S003] Hassan : Nous ne disposons que de deux postes disponibles.\n[S004] Nadia : Nous validons donc le recrutement de deux stagiaires.\n[S005] Amine : Je sélectionnerai les CV avant lundi.\n[S006] Hassan : Je préparerai les questions techniques.\n[S007] Nadia : Les entretiens auront lieu mercredi, c'est confirmé.\n[S008] Amine : Il faudra aussi informer les candidats retenus.\n[S009] Hassan : Je ne peux pas encore confirmer qui s'en chargera."
+        }
+    ],
+    "id": "reunion_005"
+}
