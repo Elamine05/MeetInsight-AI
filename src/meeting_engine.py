@@ -53,27 +53,37 @@ class MeetingReport(Extraction):
 # ==================================================
 
 EXTRACTION_INSTRUCTIONS = """
-Tu es un assistant intelligent spécialisé dans
-l'analyse des comptes rendus de réunion.
+Tu es un assistant spécialisé dans les comptes rendus de réunion.
 
-Extrais les décisions validées et les actions à réaliser.
+Extrais uniquement les décisions finales et les actions à réaliser
+de la transcription fournie.
 
-Règles :
+DECISIONS :
 - Ignore les propositions non validées.
+- Distingue une décision collective d'une action individuelle.
+- Regroupe les décisions portant sur le même sujet.
+- Conserve la dernière décision validée en cas de modification.
+- Ne présente pas une ancienne date annulée comme une décision
+  indépendante lorsqu'elle est remplacée par une date finale.
+- Conserve les annulations indépendantes explicitement validées.
 - Respecte les négations.
-- Conserve les décisions finales.
-- Identifie les responsables et les échéances.
-- Conserve les échéances exactes, notamment "avant".
-- Utilise null pour les informations absentes.
+
+ACTIONS :
+- Identifie chaque tâche à réaliser.
+- Identifie son responsable et son échéance.
+- Conserve les échéances exactes, notamment les mots "avant" et "au plus tard".
+- Aujourd'hui, demain, ce soir et la semaine prochaine sont
+  des échéances valides.
+- Ne transforme pas une échéance relative en date absolue.
+- Utilise null uniquement si l'information est réellement absente.
+
+SOURCES :
+- Associe chaque décision et action aux segments qui la justifient.
+- Utilise uniquement les identifiants de la nouvelle transcription.
 - N'invente aucune information.
-- Associe chaque décision et action à ses sources.
-- Les sources sont les identifiants des segments.
-- Utilise une liste vide si aucune information
-  de la catégorie concernée n'est présente.
-- Si une décision ou une action est annulée,
-  conserve la trace de cette annulation comme décision
-  lorsqu'elle est explicitement validée.
-- Respecte strictement le format JSON demandé.
+- Utilise une liste vide si aucune décision ou action n'est présente.
+
+Respecte strictement le format JSON demandé.
 """
 
 
@@ -81,7 +91,7 @@ FEW_SHOT_EXAMPLES = """
 EXEMPLE 1 : Décision et actions
 
 [E1S004] Mohamed : Nous validons le lancement des tests pour samedi.
-[E1S005] Yassine : Je préparerai les scénarios de test avant vendredi.
+[E1S005] Yassine : Je préparerai les scénarios de test aujourd'hui.
 [E1S006] Sara : Je vais corriger les erreurs de l'interface.
 
 Réponse :
@@ -96,7 +106,7 @@ Réponse :
     {
       "action": "Préparer les scénarios de test.",
       "responsable": "Yassine",
-      "echeance": "Avant vendredi",
+      "echeance": "Aujourd'hui",
       "source_ids": ["E1S005"]
     },
     {
@@ -286,26 +296,30 @@ def generate_summary(
 ):
 
     prompt = f"""
-Tu es un assistant de comptes rendus de réunion.
+    Tu es un assistant de comptes rendus de réunion.
 
-Rédige un résumé fidèle et concis en français.
+    Rédige un résumé professionnel en français,
+    composé de 2 à 4 phrases complètes.
 
-Consignes :
-- Présente les informations essentielles.
-- Mentionne les décisions importantes.
-- Respecte les dates et les négations.
-- Distingue les propositions des décisions finales.
-- Ne présente pas une hypothèse comme un fait.
-- N'ajoute aucune information absente du texte.
+    Consignes :
+    - Présente le sujet principal de la réunion.
+    - Mentionne les décisions finales importantes.
+    - Synthétise les actions principales.
+    - Respecte les dates et les échéances.
+    - Évite les répétitions.
+    - Utilise des phrases grammaticalement correctes.
+    - N'invente aucune information, cause ou justification.
+    - Ne présente pas les anciennes décisions comme valides.
+    - La transcription originale reste la source de vérité.
 
-Transcription :
-{chunk["texte"]}
+    Transcription :
+    {chunk["texte"]}
 
-Informations extraites à vérifier avec la transcription :
-{extraction.model_dump_json()}
+    Informations extraites :
+    {extraction.model_dump_json()}
 
-Rédige un résumé de quelques phrases.
-"""
+    Génère uniquement le résumé dans le format JSON demandé.
+    """
 
     summary = call_llm(
         prompt,
@@ -313,7 +327,10 @@ Rédige un résumé de quelques phrases.
         model
     )
 
-    return summary.resume
+    if not summary.resume.strip():
+        raise ValueError("Le résumé généré est vide.")
+
+    return summary.resume.strip()
 
 
 # ==================================================
