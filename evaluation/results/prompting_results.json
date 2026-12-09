@@ -1,0 +1,258 @@
+{
+    "options": {
+        "temperature": 0.1,
+        "num_ctx": 4096,
+        "num_predict": 1024,
+        "seed": 42
+    },
+    "instructions": "\nTu es un assistant intelligent de comptes rendus de réunion.\n\nGénère un compte rendu structuré en français.\n\nConsignes :\n- Produis un résumé fidèle et concis.\n- Extrais uniquement les décisions validées.\n- Ignore les propositions non acceptées.\n- Conserve uniquement les décisions finales.\n- Extrais les actions à réaliser.\n- Identifie les responsables et les échéances.\n- Utilise null pour les informations manquantes.\n- N'invente aucune information.\n- Utilise une liste vide en l'absence de décisions ou d'actions.\n- Respecte le format JSON demandé.\n",
+    "few_shot_examples": "\nEXEMPLE 1\n\nTranscription :\nMohamed : Nous devons organiser la phase de test de notre application.\nYassine : Le développement des fonctionnalités principales est terminé.\nSara : Il reste quelques erreurs dans l'interface.\nMohamed : Nous validons le lancement des tests pour samedi.\nYassine : Je préparerai les scénarios de test avant vendredi.\nSara : Je vais corriger les erreurs de l'interface.\nMohamed : Très bien, nous retenons cette organisation.\n\nCompte rendu attendu :\n{\n  \"resume\": \"L'équipe a préparé la phase de test de l'application. Le lancement des tests est fixé à samedi et les tâches préparatoires ont été réparties.\",\n  \"decisions\": [\n    \"Lancer les tests samedi.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Préparer les scénarios de test.\",\n      \"responsable\": \"Yassine\",\n      \"echeance\": \"Avant vendredi\"\n    },\n    {\n      \"action\": \"Corriger les erreurs de l'interface.\",\n      \"responsable\": \"Sara\",\n      \"echeance\": null\n    }\n  ]\n}\n\n\nEXEMPLE 2\n\nTranscription :\nImane : Nous devons choisir le canal principal de notre campagne.\nMehdi : Je propose de lancer une campagne à la télévision.\nImane : Le budget ne permet pas cette option.\nSofia : Les réseaux sociaux seraient plus accessibles.\nMehdi : Nous pouvons commencer avec Instagram et LinkedIn.\nImane : D'accord, nous validons Instagram et LinkedIn uniquement.\nSofia : Je préparerai les visuels avant jeudi.\nMehdi : Je rédigerai les publications avant vendredi.\nImane : Nous ne lançons pas encore de campagne payante.\nSofia : Très bien, nous commencerons avec les publications organiques.\n\nCompte rendu attendu :\n{\n  \"resume\": \"La campagne marketing sera réalisée sur Instagram et LinkedIn avec des publications organiques. La télévision et le lancement immédiat d'une campagne payante ne sont pas retenus.\",\n  \"decisions\": [\n    \"Utiliser uniquement Instagram et LinkedIn.\",\n    \"Ne pas lancer de campagne payante pour le moment.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Préparer les visuels.\",\n      \"responsable\": \"Sofia\",\n      \"echeance\": \"Avant jeudi\"\n    },\n    {\n      \"action\": \"Rédiger les publications.\",\n      \"responsable\": \"Mehdi\",\n      \"echeance\": \"Avant vendredi\"\n    }\n  ]\n}\n\n\nEXEMPLE 3\n\nTranscription :\nMohamed : Plusieurs utilisateurs ne peuvent plus accéder à l'application.\nSara : Le problème est apparu après la dernière mise à jour.\nYassine : Je pense que la base de données est responsable.\nSara : Nous n'avons pas encore de preuve.\nMohamed : Il faut suspendre les nouveaux déploiements.\nYassine : Je propose plutôt de redémarrer immédiatement tous les services.\nSara : Ce serait risqué avant la sauvegarde.\nMohamed : D'accord, nous confirmons la suspension des déploiements.\nMohamed : Aucun redémarrage général ne sera effectué avant le diagnostic.\nYassine : Je vais analyser les journaux avant 15 heures.\nSara : Je préparerai une sauvegarde avant 14 heures.\nMohamed : Il faudra également rédiger un rapport d'incident.\nSara : Nous n'avons pas encore désigné son responsable.\n\nCompte rendu attendu :\n{\n  \"resume\": \"Un incident empêche plusieurs utilisateurs d'accéder à l'application après une mise à jour. La cause n'est pas confirmée. Les déploiements sont suspendus et aucun redémarrage général ne sera effectué avant le diagnostic.\",\n  \"decisions\": [\n    \"Suspendre les nouveaux déploiements.\",\n    \"Ne pas effectuer de redémarrage général avant le diagnostic.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Analyser les journaux.\",\n      \"responsable\": \"Yassine\",\n      \"echeance\": \"Avant 15 heures\"\n    },\n    {\n      \"action\": \"Préparer une sauvegarde.\",\n      \"responsable\": \"Sara\",\n      \"echeance\": \"Avant 14 heures\"\n    },\n    {\n      \"action\": \"Rédiger un rapport d'incident.\",\n      \"responsable\": null,\n      \"echeance\": null\n    }\n  ]\n}\n",
+    "results": [
+        {
+            "rapport": {
+                "resume": "Organisation d'une formation Python pour les nouveaux employés prévue mardi prochain.",
+                "decisions": [
+                    "Confirmation de la formation Python pour mardi prochain."
+                ],
+                "actions": [
+                    {
+                        "action": "Préparer les supports pédagogiques",
+                        "responsable": "Amine",
+                        "echeance": "Lundi"
+                    },
+                    {
+                        "action": "Réserver la salle",
+                        "responsable": "Karim",
+                        "echeance": "Aujourd'hui"
+                    }
+                ]
+            },
+            "json_valide": true,
+            "duree_s": 23.76,
+            "tokens_entree": 251,
+            "tokens_sortie": 133,
+            "tokens_par_seconde": 12.64,
+            "sortie_brute": "{\n  \"resume\": \"Organisation d'une formation Python pour les nouveaux employés prévue mardi prochain.\",\n  \"decisions\": [\n    \"Confirmation de la formation Python pour mardi prochain.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Préparer les supports pédagogiques\",\n      \"responsable\": \"Amine\",\n      \"echeance\": \"Lundi\"\n    },\n    {\n      \"action\": \"Réserver la salle\",\n      \"responsable\": \"Karim\",\n      \"echeance\": \"Aujourd'hui\"\n    }\n  ]\n}",
+            "erreur": null,
+            "model": "qwen3.5:4b-q4_K_M",
+            "strategie": "zero-shot",
+            "id": "reunion_002"
+        },
+        {
+            "rapport": {
+                "resume": "La livraison initialement prévue pour le 10 décembre a été reportée à plusieurs reprises en raison de tests de sécurité non terminés et d'indisponibilité du client, aboutissant à une date finale fixée au 15 décembre avant que Salma ne propose le 14 décembre. Les tâches de tests et de documentation ont été ajustées pour respecter cette nouvelle échéance.",
+                "decisions": [
+                    "La livraison est reportée au 14 décembre (annulation du 13 décembre).",
+                    "Les tests de sécurité doivent être terminés avant le 12 décembre.",
+                    "La mise à jour de la documentation doit être effectuée avant le 14 décembre."
+                ],
+                "actions": [
+                    {
+                        "action": "Contacter le client pour confirmer le nouveau créneau de livraison.",
+                        "responsable": "Salma",
+                        "echeance": null
+                    },
+                    {
+                        "action": "Terminer les tests de sécurité.",
+                        "responsable": "Omar",
+                        "echeance": "12 décembre"
+                    },
+                    {
+                        "action": "Mettre à jour la documentation.",
+                        "responsable": "Lina",
+                        "echeance": "14 décembre"
+                    }
+                ]
+            },
+            "json_valide": true,
+            "duree_s": 39.24,
+            "tokens_entree": 380,
+            "tokens_sortie": 301,
+            "tokens_par_seconde": 12.51,
+            "sortie_brute": "{\n  \"resume\": \"La livraison initialement prévue pour le 10 décembre a été reportée à plusieurs reprises en raison de tests de sécurité non terminés et d'indisponibilité du client, aboutissant à une date finale fixée au 15 décembre avant que Salma ne propose le 14 décembre. Les tâches de tests et de documentation ont été ajustées pour respecter cette nouvelle échéance.\",\n  \"decisions\": [\n    \"La livraison est reportée au 14 décembre (annulation du 13 décembre).\",\n    \"Les tests de sécurité doivent être terminés avant le 12 décembre.\",\n    \"La mise à jour de la documentation doit être effectuée avant le 14 décembre.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Contacter le client pour confirmer le nouveau créneau de livraison.\",\n      \"responsable\": \"Salma\",\n      \"echeance\": null\n    },\n    {\n      \"action\": \"Terminer les tests de sécurité.\",\n      \"responsable\": \"Omar\",\n      \"echeance\": \"12 décembre\"\n    },\n    {\n      \"action\": \"Mettre à jour la documentation.\",\n      \"responsable\": \"Lina\",\n      \"echeance\": \"14 décembre\"\n    }\n  ]\n}",
+            "erreur": null,
+            "model": "qwen3.5:4b-q4_K_M",
+            "strategie": "zero-shot",
+            "id": "reunion_008"
+        },
+        {
+            "rapport": {
+                "resume": "Une formation Python pour les nouveaux employés a été organisée pour mardi prochain. Les supports pédagogiques seront préparés avant lundi et la salle réservée aujourd'hui.",
+                "decisions": [
+                    "Organiser la formation Python pour mardi prochain."
+                ],
+                "actions": [
+                    {
+                        "action": "Préparer les supports pédagogiques.",
+                        "responsable": "Amine",
+                        "echeance": "Avant lundi"
+                    },
+                    {
+                        "action": "Réserver la salle.",
+                        "responsable": "Karim",
+                        "echeance": "Aujourd'hui"
+                    }
+                ]
+            },
+            "json_valide": true,
+            "duree_s": 43.94,
+            "tokens_entree": 1312,
+            "tokens_sortie": 151,
+            "tokens_par_seconde": 11.95,
+            "sortie_brute": "{\n  \"resume\": \"Une formation Python pour les nouveaux employés a été organisée pour mardi prochain. Les supports pédagogiques seront préparés avant lundi et la salle réservée aujourd'hui.\",\n  \"decisions\": [\n    \"Organiser la formation Python pour mardi prochain.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Préparer les supports pédagogiques.\",\n      \"responsable\": \"Amine\",\n      \"echeance\": \"Avant lundi\"\n    },\n    {\n      \"action\": \"Réserver la salle.\",\n      \"responsable\": \"Karim\",\n      \"echeance\": \"Aujourd'hui\"\n    }\n  ]\n}",
+            "erreur": null,
+            "model": "qwen3.5:4b-q4_K_M",
+            "strategie": "few-shot",
+            "id": "reunion_002"
+        },
+        {
+            "rapport": {
+                "resume": "La livraison initialement prévue pour le 10 décembre a été reportée au 15 décembre après une analyse des délais de tests et de documentation. Le client n'est pas disponible le 13, ce qui a conduit à un nouveau délai intermédiaire proposé par Salma, accepté par Lina.",
+                "decisions": [
+                    "Reporter la livraison au 15 décembre.",
+                    "Annuler la date du 13 décembre."
+                ],
+                "actions": [
+                    {
+                        "action": "Terminer les tests de sécurité.",
+                        "responsable": "Omar",
+                        "echeance": "Avant le 12 décembre"
+                    },
+                    {
+                        "action": "Mettre à jour la documentation.",
+                        "responsable": "Lina",
+                        "echeance": "Avant le 14 décembre"
+                    },
+                    {
+                        "action": "Contacter le client.",
+                        "responsable": "Salma",
+                        "echeance": "Aujourd'hui"
+                    }
+                ]
+            },
+            "json_valide": true,
+            "duree_s": 57.12,
+            "tokens_entree": 1441,
+            "tokens_sortie": 247,
+            "tokens_par_seconde": 11.04,
+            "sortie_brute": "{\n  \"resume\": \"La livraison initialement prévue pour le 10 décembre a été reportée au 15 décembre après une analyse des délais de tests et de documentation. Le client n'est pas disponible le 13, ce qui a conduit à un nouveau délai intermédiaire proposé par Salma, accepté par Lina.\",\n  \"decisions\": [\n    \"Reporter la livraison au 15 décembre.\",\n    \"Annuler la date du 13 décembre.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Terminer les tests de sécurité.\",\n      \"responsable\": \"Omar\",\n      \"echeance\": \"Avant le 12 décembre\"\n    },\n    {\n      \"action\": \"Mettre à jour la documentation.\",\n      \"responsable\": \"Lina\",\n      \"echeance\": \"Avant le 14 décembre\"\n    },\n    {\n      \"action\": \"Contacter le client.\",\n      \"responsable\": \"Salma\",\n      \"echeance\": \"Aujourd'hui\"\n    }\n  ]\n}",
+            "erreur": null,
+            "model": "qwen3.5:4b-q4_K_M",
+            "strategie": "few-shot",
+            "id": "reunion_008"
+        },
+        {
+            "rapport": {
+                "resume": "La formation Python pour les nouveaux employés est fixée au mardi prochain. Amine prépare les supports pédagogiques avant lundi et Karim réserve la salle aujourd'hui.",
+                "decisions": [
+                    "Formation Python pour les nouveaux employés le mardi prochain."
+                ],
+                "actions": [
+                    {
+                        "action": "Préparation des supports pédagogiques",
+                        "responsable": "Amine",
+                        "echeance": "Avant lundi"
+                    }
+                ]
+            },
+            "json_valide": true,
+            "duree_s": 34.47,
+            "tokens_entree": 288,
+            "tokens_sortie": 116,
+            "tokens_par_seconde": 7.76,
+            "sortie_brute": "{\n  \"resume\": \"La formation Python pour les nouveaux employés est fixée au mardi prochain. Amine prépare les supports pédagogiques avant lundi et Karim réserve la salle aujourd'hui.\",\n  \"decisions\": [\n    \"Formation Python pour les nouveaux employés le mardi prochain.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Préparation des supports pédagogiques\",\n      \"responsable\": \"Amine\",\n      \"echeance\": \"Avant lundi\"\n    }\n  ]\n}",
+            "erreur": null,
+            "model": "qwen2.5:7b-instruct-q4_K_M",
+            "strategie": "zero-shot",
+            "id": "reunion_002"
+        },
+        {
+            "rapport": {
+                "resume": "La livraison initialement prévue pour le 10 décembre a été reportée au 15 décembre. Les tests de sécurité devraient être terminés avant le 12 décembre et la documentation avant le 14 décembre. Salma contacterait le client aujourd'hui.",
+                "decisions": [
+                    "La livraison aura lieu le 15 décembre.",
+                    "La date du 13 décembre est annulée."
+                ],
+                "actions": [
+                    {
+                        "action": "Terminer les tests de sécurité",
+                        "responsable": "Omar",
+                        "echeance": "12 décembre"
+                    },
+                    {
+                        "action": "Mettre à jour la documentation",
+                        "responsable": "Lina",
+                        "echeance": "14 décembre"
+                    }
+                ]
+            },
+            "json_valide": true,
+            "duree_s": 43.55,
+            "tokens_entree": 405,
+            "tokens_sortie": 183,
+            "tokens_par_seconde": 8.45,
+            "sortie_brute": "{\n  \"resume\": \"La livraison initialement prévue pour le 10 décembre a été reportée au 15 décembre. Les tests de sécurité devraient être terminés avant le 12 décembre et la documentation avant le 14 décembre. Salma contacterait le client aujourd'hui.\",\n  \"decisions\": [\n    \"La livraison aura lieu le 15 décembre.\",\n    \"La date du 13 décembre est annulée.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Terminer les tests de sécurité\",\n      \"responsable\": \"Omar\",\n      \"echeance\": \"12 décembre\"\n    },\n    {\n      \"action\": \"Mettre à jour la documentation\",\n      \"responsable\": \"Lina\",\n      \"echeance\": \"14 décembre\"\n    }\n  ]\n}",
+            "erreur": null,
+            "model": "qwen2.5:7b-instruct-q4_K_M",
+            "strategie": "zero-shot",
+            "id": "reunion_008"
+        },
+        {
+            "rapport": {
+                "resume": "Une formation Python est organisée pour les nouveaux employés le mardi prochain. Les préparatifs nécessaires ont été répartis entre les membres de l'équipe.",
+                "decisions": [
+                    "Confirmer la formation pour mardi prochain."
+                ],
+                "actions": [
+                    {
+                        "action": "Préparer les supports pédagogiques.",
+                        "responsable": "Amine",
+                        "echeance": "Avant lundi"
+                    },
+                    {
+                        "action": "Réserver la salle.",
+                        "responsable": "Karim",
+                        "echeance": null
+                    }
+                ]
+            },
+            "json_valide": true,
+            "duree_s": 72.24,
+            "tokens_entree": 1344,
+            "tokens_sortie": 144,
+            "tokens_par_seconde": 8.0,
+            "sortie_brute": "{\n  \"resume\": \"Une formation Python est organisée pour les nouveaux employés le mardi prochain. Les préparatifs nécessaires ont été répartis entre les membres de l'équipe.\",\n  \"decisions\": [\n    \"Confirmer la formation pour mardi prochain.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Préparer les supports pédagogiques.\",\n      \"responsable\": \"Amine\",\n      \"echeance\": \"Avant lundi\"\n    },\n    {\n      \"action\": \"Réserver la salle.\",\n      \"responsable\": \"Karim\",\n      \"echeance\": null\n    }\n  ]\n}",
+            "erreur": null,
+            "model": "qwen2.5:7b-instruct-q4_K_M",
+            "strategie": "few-shot",
+            "id": "reunion_002"
+        },
+        {
+            "rapport": {
+                "resume": "La livraison initialement prévue pour le 10 décembre a été reportée au 15 décembre. Les tests de sécurité et la documentation seront finalisés respectivement le 12 et le 14 décembre. Le client sera contacté aujourd'hui.",
+                "decisions": [
+                    "Reporter la livraison au 15 décembre.",
+                    "Terminer les tests de sécurité avant le 12 décembre.",
+                    "Terminer la documentation avant le 14 décembre."
+                ],
+                "actions": [
+                    {
+                        "action": "Contacter le client.",
+                        "responsable": "Salma",
+                        "echeance": null
+                    }
+                ]
+            },
+            "json_valide": true,
+            "duree_s": 73.94,
+            "tokens_entree": 1461,
+            "tokens_sortie": 150,
+            "tokens_par_seconde": 7.79,
+            "sortie_brute": "{\n  \"resume\": \"La livraison initialement prévue pour le 10 décembre a été reportée au 15 décembre. Les tests de sécurité et la documentation seront finalisés respectivement le 12 et le 14 décembre. Le client sera contacté aujourd'hui.\",\n  \"decisions\": [\n    \"Reporter la livraison au 15 décembre.\",\n    \"Terminer les tests de sécurité avant le 12 décembre.\",\n    \"Terminer la documentation avant le 14 décembre.\"\n  ],\n  \"actions\": [\n    {\n      \"action\": \"Contacter le client.\",\n      \"responsable\": \"Salma\",\n      \"echeance\": null\n    }\n  ]\n}",
+            "erreur": null,
+            "model": "qwen2.5:7b-instruct-q4_K_M",
+            "strategie": "few-shot",
+            "id": "reunion_008"
+        }
+    ]
+}

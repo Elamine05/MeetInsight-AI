@@ -62,3 +62,10 @@ CHUNK_OVERLAP = 200
 # ==========================================
 
 LANGUAGE = "fr"
+
+
+PROMPT_STRATEGY = "few-shot"
+
+NUM_PREDICT = 1024
+
+SEED = 42
