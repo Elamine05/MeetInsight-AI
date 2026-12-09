@@ -1,0 +1,27 @@
+{
+    "id": "reunion_003",
+    "titre": "Préparation d'une présentation",
+    "domaine": "Gestion de projet",
+    "difficulte": "Simple",
+    "resume": "L'équipe a validé une présentation de quinze minutes. Les diapositives, la démonstration et une répétition générale doivent être préparées.",
+    "decisions": [
+        "Retenir une présentation de quinze minutes."
+    ],
+    "actions": [
+        {
+            "action": "Préparer les diapositives.",
+            "responsable": "Lina",
+            "echeance": "Avant mercredi"
+        },
+        {
+            "action": "Réaliser la démonstration.",
+            "responsable": "Omar",
+            "echeance": "Vendredi"
+        },
+        {
+            "action": "Prévoir une répétition générale.",
+            "responsable": null,
+            "echeance": null
+        }
+    ]
+}

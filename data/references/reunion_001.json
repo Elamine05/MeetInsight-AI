@@ -1,0 +1,22 @@
+{
+    "id": "reunion_001",
+    "titre": "Suivi du projet informatique",
+    "domaine": "Informatique",
+    "difficulte": "Simple",
+    "resume": "L'équipe a préparé la phase de test de l'application. Le lancement des tests est fixé à samedi et les tâches préparatoires ont été réparties.",
+    "decisions": [
+        "Lancer les tests samedi."
+    ],
+    "actions": [
+        {
+            "action": "Préparer les scénarios de test.",
+            "responsable": "Yassine",
+            "echeance": "Avant vendredi"
+        },
+        {
+            "action": "Corriger les erreurs de l'interface.",
+            "responsable": "Sara",
+            "echeance": null
+        }
+    ]
+}

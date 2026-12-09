@@ -1,0 +1,27 @@
+{
+    "id": "reunion_006",
+    "titre": "Maintenance du serveur interne",
+    "domaine": "Maintenance informatique",
+    "difficulte": "Intermédiaire",
+    "resume": "Des ralentissements ont été constatés sur le serveur interne. Une maintenance est validée pour samedi, avec une sauvegarde préalable, une analyse des journaux et une communication aux utilisateurs.",
+    "decisions": [
+        "Effectuer la maintenance du serveur samedi."
+    ],
+    "actions": [
+        {
+            "action": "Réaliser la sauvegarde complète.",
+            "responsable": "Karim",
+            "echeance": "Vendredi soir"
+        },
+        {
+            "action": "Vérifier les journaux système.",
+            "responsable": "Youssef",
+            "echeance": "Avant jeudi"
+        },
+        {
+            "action": "Informer les utilisateurs.",
+            "responsable": "Rania",
+            "echeance": "Avant vendredi"
+        }
+    ]
+}

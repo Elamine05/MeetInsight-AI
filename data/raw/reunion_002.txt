@@ -1,0 +1,6 @@
+Nadia : Nous devons organiser une formation Python pour les nouveaux employés.
+Karim : La salle est disponible mardi prochain.
+Nadia : Nous confirmons donc la formation pour mardi prochain.
+Amine : Je préparerai les supports pédagogiques avant lundi.
+Karim : Je vais réserver la salle aujourd'hui.
+Nadia : Merci, nous pouvons clôturer la réunion.

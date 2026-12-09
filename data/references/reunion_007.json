@@ -1,0 +1,28 @@
+{
+    "id": "reunion_007",
+    "titre": "Gestion d'un incident technique",
+    "domaine": "Informatique",
+    "difficulte": "Complexe",
+    "resume": "Un incident empêche plusieurs utilisateurs d'accéder à l'application après une mise à jour. La cause n'est pas confirmée. Les déploiements sont suspendus et aucun redémarrage général ne sera effectué avant le diagnostic.",
+    "decisions": [
+        "Suspendre les nouveaux déploiements.",
+        "Ne pas effectuer de redémarrage général avant le diagnostic."
+    ],
+    "actions": [
+        {
+            "action": "Analyser les journaux.",
+            "responsable": "Yassine",
+            "echeance": "Avant 15 heures"
+        },
+        {
+            "action": "Préparer une sauvegarde.",
+            "responsable": "Sara",
+            "echeance": "Avant 14 heures"
+        },
+        {
+            "action": "Rédiger un rapport d'incident.",
+            "responsable": null,
+            "echeance": null
+        }
+    ]
+}

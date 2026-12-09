@@ -1,0 +1,13 @@
+Hassan : Le budget initial du projet était de 50 000 dirhams.
+Nadia : Nous devons réduire les dépenses prévues.
+Karim : Je propose un budget de 45 000 dirhams.
+Hassan : Cette proposition reste trop élevée.
+Nadia : Nous pouvons reporter l'achat des nouveaux équipements.
+Karim : Dans ce cas, un budget de 40 000 dirhams serait suffisant.
+Hassan : Nous validons définitivement un budget de 40 000 dirhams.
+Nadia : Nous validons également le report de l'achat des équipements.
+Karim : Je mettrai à jour le tableau budgétaire avant jeudi.
+Nadia : Je vais contacter le fournisseur vendredi.
+Hassan : Il faudra vérifier les contrats existants.
+Karim : Est-ce que nous devons aussi supprimer les formations ?
+Hassan : Non, aucune décision n'est prise concernant les formations.

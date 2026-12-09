@@ -1,0 +1,9 @@
+Nadia : Nous avons reçu plusieurs candidatures pour les stages.
+Amine : Je propose de recruter quatre stagiaires.
+Hassan : Nous ne disposons que de deux postes disponibles.
+Nadia : Nous validons donc le recrutement de deux stagiaires.
+Amine : Je sélectionnerai les CV avant lundi.
+Hassan : Je préparerai les questions techniques.
+Nadia : Les entretiens auront lieu mercredi, c'est confirmé.
+Amine : Il faudra aussi informer les candidats retenus.
+Hassan : Je ne peux pas encore confirmer qui s'en chargera.

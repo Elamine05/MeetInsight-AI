@@ -1,0 +1,13 @@
+Salma : Nous avions initialement prévu la livraison pour le 10 décembre.
+Omar : Les tests de sécurité ne sont pas terminés.
+Lina : Il faudrait au moins trois jours supplémentaires.
+Salma : Décidons provisoirement de reporter au 13 décembre.
+Omar : Le client n'est pas disponible le 13.
+Lina : Le 15 décembre serait plus adapté.
+Salma : Très bien, décision finale, la livraison aura lieu le 15 décembre.
+Salma : La date du 13 décembre est annulée.
+Omar : Je terminerai les tests de sécurité avant le 12 décembre.
+Lina : Je devais mettre à jour la documentation avant le 11.
+Salma : Je te propose plutôt le 14 décembre.
+Lina : D'accord, je terminerai la documentation avant le 14 décembre.
+Salma : Je contacterai le client aujourd'hui.

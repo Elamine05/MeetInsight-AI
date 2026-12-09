@@ -1,0 +1,28 @@
+{
+    "id": "reunion_009",
+    "titre": "Arbitrage budgétaire",
+    "domaine": "Finance",
+    "difficulte": "Complexe",
+    "resume": "L'équipe a réduit le budget du projet à 40 000 dirhams et reporté l'achat des équipements. Aucune décision n'a été prise concernant la suppression des formations.",
+    "decisions": [
+        "Fixer le budget à 40 000 dirhams.",
+        "Reporter l'achat des nouveaux équipements."
+    ],
+    "actions": [
+        {
+            "action": "Mettre à jour le tableau budgétaire.",
+            "responsable": "Karim",
+            "echeance": "Avant jeudi"
+        },
+        {
+            "action": "Contacter le fournisseur.",
+            "responsable": "Nadia",
+            "echeance": "Vendredi"
+        },
+        {
+            "action": "Vérifier les contrats existants.",
+            "responsable": null,
+            "echeance": null
+        }
+    ]
+}

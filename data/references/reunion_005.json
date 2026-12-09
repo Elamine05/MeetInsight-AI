@@ -1,0 +1,28 @@
+{
+    "id": "reunion_005",
+    "titre": "Recrutement de stagiaires",
+    "domaine": "Ressources humaines",
+    "difficulte": "Intermédiaire",
+    "resume": "Le recrutement de deux stagiaires a été validé. Les entretiens sont fixés à mercredi. La sélection des CV, la préparation des questions et l'information des candidats retenus sont à réaliser.",
+    "decisions": [
+        "Recruter deux stagiaires.",
+        "Organiser les entretiens mercredi."
+    ],
+    "actions": [
+        {
+            "action": "Sélectionner les CV.",
+            "responsable": "Amine",
+            "echeance": "Avant lundi"
+        },
+        {
+            "action": "Préparer les questions techniques.",
+            "responsable": "Hassan",
+            "echeance": null
+        },
+        {
+            "action": "Informer les candidats retenus.",
+            "responsable": null,
+            "echeance": null
+        }
+    ]
+}

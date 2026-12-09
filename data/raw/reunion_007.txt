@@ -1,0 +1,13 @@
+Mohamed : Plusieurs utilisateurs ne peuvent plus accéder à l'application.
+Sara : Le problème est apparu après la dernière mise à jour.
+Yassine : Je pense que la base de données est responsable.
+Sara : Nous n'avons pas encore de preuve.
+Mohamed : Il faut suspendre les nouveaux déploiements.
+Yassine : Je propose plutôt de redémarrer immédiatement tous les services.
+Sara : Ce serait risqué avant la sauvegarde.
+Mohamed : D'accord, nous confirmons la suspension des déploiements.
+Mohamed : Aucun redémarrage général ne sera effectué avant le diagnostic.
+Yassine : Je vais analyser les journaux avant 15 heures.
+Sara : Je préparerai une sauvegarde avant 14 heures.
+Mohamed : Il faudra également rédiger un rapport d'incident.
+Sara : Nous n'avons pas encore désigné son responsable.

@@ -1,0 +1,7 @@
+Mohamed : Nous devons organiser la phase de test de notre application.
+Yassine : Le développement des fonctionnalités principales est terminé.
+Sara : Il reste quelques erreurs dans l'interface.
+Mohamed : Nous validons le lancement des tests pour samedi.
+Yassine : Je préparerai les scénarios de test avant vendredi.
+Sara : Je vais corriger les erreurs de l'interface.
+Mohamed : Très bien, nous retenons cette organisation.

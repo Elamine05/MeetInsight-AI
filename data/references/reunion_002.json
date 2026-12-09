@@ -1,0 +1,22 @@
+{
+    "id": "reunion_002",
+    "titre": "Organisation d'une formation",
+    "domaine": "Ressources humaines",
+    "difficulte": "Simple",
+    "resume": "Une formation Python destinée aux nouveaux employés est confirmée pour mardi prochain. Les supports pédagogiques et la réservation de la salle sont à préparer.",
+    "decisions": [
+        "Organiser la formation Python mardi prochain."
+    ],
+    "actions": [
+        {
+            "action": "Préparer les supports pédagogiques.",
+            "responsable": "Amine",
+            "echeance": "Avant lundi"
+        },
+        {
+            "action": "Réserver la salle.",
+            "responsable": "Karim",
+            "echeance": "Aujourd'hui"
+        }
+    ]
+}

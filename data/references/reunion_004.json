@@ -1,0 +1,23 @@
+{
+    "id": "reunion_004",
+    "titre": "Lancement d'une campagne marketing",
+    "domaine": "Marketing",
+    "difficulte": "Intermédiaire",
+    "resume": "La campagne marketing sera réalisée sur Instagram et LinkedIn avec des publications organiques. La télévision et le lancement immédiat d'une campagne payante ne sont pas retenus.",
+    "decisions": [
+        "Utiliser uniquement Instagram et LinkedIn.",
+        "Ne pas lancer de campagne payante pour le moment."
+    ],
+    "actions": [
+        {
+            "action": "Préparer les visuels.",
+            "responsable": "Sofia",
+            "echeance": "Avant jeudi"
+        },
+        {
+            "action": "Rédiger les publications.",
+            "responsable": "Mehdi",
+            "echeance": "Avant vendredi"
+        }
+    ]
+}

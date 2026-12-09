@@ -1,0 +1,27 @@
+{
+    "id": "reunion_008",
+    "titre": "Modification du calendrier du projet",
+    "domaine": "Gestion de projet",
+    "difficulte": "Complexe",
+    "resume": "En raison de tests de sécurité non terminés et des disponibilités du client, la livraison est finalement reportée au 15 décembre. Les anciennes dates ne sont plus retenues et l'échéance de documentation est modifiée.",
+    "decisions": [
+        "Fixer la livraison au 15 décembre."
+    ],
+    "actions": [
+        {
+            "action": "Terminer les tests de sécurité.",
+            "responsable": "Omar",
+            "echeance": "Avant le 12 décembre"
+        },
+        {
+            "action": "Mettre à jour la documentation.",
+            "responsable": "Lina",
+            "echeance": "Avant le 14 décembre"
+        },
+        {
+            "action": "Contacter le client.",
+            "responsable": "Salma",
+            "echeance": "Aujourd'hui"
+        }
+    ]
+}

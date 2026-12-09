@@ -1,0 +1,9 @@
+Karim : Le serveur interne présente des ralentissements.
+Rania : Les utilisateurs signalent surtout des problèmes le matin.
+Karim : Je propose un arrêt de maintenance samedi.
+Youssef : Cela évitera de perturber les utilisateurs.
+Rania : Nous validons la maintenance pour samedi.
+Karim : Je réaliserai la sauvegarde complète vendredi soir.
+Youssef : Je vérifierai les journaux système avant jeudi.
+Rania : Je vais informer les utilisateurs avant vendredi.
+Karim : Le remplacement du serveur reste une possibilité, mais rien n'est décidé.
