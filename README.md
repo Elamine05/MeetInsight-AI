@@ -19,13 +19,18 @@ contenant un résumé, les décisions prises et les actions à réaliser.
 
 ## Technologies principales
 
-- Python
+- Python 3.13
 - Streamlit
 - Ollama
-- Mistral-7B-Instruct-v0.3
-- Qwen2.5-7B-Instruct
+- Qwen3.5 4B
+- Qwen2.5 7B Instruct
 - spaCy
 - Pydantic
+- Pandas
+- ReportLab
+- Jupyter
+- ROUGE-score
+- Pytest
 
 ## État du projet
 
