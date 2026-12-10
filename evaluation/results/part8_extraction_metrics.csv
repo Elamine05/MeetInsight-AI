@@ -1,0 +1,5 @@
+﻿Méthode;Catégorie;TP;FP;FN;Précision;Rappel;F1-score
+Baseline;actions;12;0;0;1.0;1.0;1.0
+Baseline;decisions;6;0;0;1.0;1.0;1.0
+MeetInsight AI;actions;11;1;1;0.9166666666666666;0.9166666666666666;0.9166666666666666
+MeetInsight AI;decisions;5;1;1;0.8333333333333334;0.8333333333333334;0.8333333333333334

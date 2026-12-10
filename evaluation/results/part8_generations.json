@@ -1,0 +1,573 @@
+[
+    {
+        "id": "reunion_003",
+        "methode": "Baseline",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 49.41,
+        "rapport": {
+            "resume": "La présentation du projet a été validée pour durer quinze minutes, avec des diapositives à préparer avant mercredi et une démonstration prévue vendredi.",
+            "decisions": [
+                "Préparer une présentation de quinze minutes."
+            ],
+            "actions": [
+                {
+                    "action": "Préparer les diapositives.",
+                    "responsable": "Lina",
+                    "echeance": "Avant mercredi"
+                },
+                {
+                    "action": "Réaliser la démonstration.",
+                    "responsable": "Omar",
+                    "echeance": "Vendredi"
+                },
+                {
+                    "action": "Prévoir une répétition générale.",
+                    "responsable": null,
+                    "echeance": null
+                }
+            ]
+        },
+        "erreur": null
+    },
+    {
+        "id": "reunion_003",
+        "methode": "MeetInsight AI",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 61.27,
+        "rapport": {
+            "decisions": [
+                {
+                    "decision": "Préparer la présentation du projet.",
+                    "source_ids": [
+                        "S001"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S001",
+                            "intervenant": "Salma",
+                            "texte": "La présentation du projet doit être préparée."
+                        }
+                    ]
+                },
+                {
+                    "decision": "Utiliser une durée de quinze minutes pour la présentation.",
+                    "source_ids": [
+                        "S003"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S003",
+                            "intervenant": "Salma",
+                            "texte": "D'accord, nous retenons une présentation de quinze minutes."
+                        }
+                    ]
+                }
+            ],
+            "actions": [
+                {
+                    "action": "Préparer les diapositives.",
+                    "responsable": "Lina",
+                    "echeance": "Avant mercredi",
+                    "source_ids": [
+                        "S004"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S004",
+                            "intervenant": "Lina",
+                            "texte": "Je préparerai les diapositives avant mercredi."
+                        }
+                    ]
+                },
+                {
+                    "action": "Réaliser la démonstration.",
+                    "responsable": "Omar",
+                    "echeance": "Vendredi",
+                    "source_ids": [
+                        "S005"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S005",
+                            "intervenant": "Omar",
+                            "texte": "Je réaliserai la démonstration vendredi."
+                        }
+                    ]
+                },
+                {
+                    "action": "Prévoir une répétition générale.",
+                    "responsable": null,
+                    "echeance": null,
+                    "source_ids": [
+                        "S006"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S006",
+                            "intervenant": "Salma",
+                            "texte": "Il faudra également prévoir une répétition générale."
+                        }
+                    ]
+                }
+            ],
+            "resume": "La réunion a confirmé que la présentation du projet doit être préparée avec une durée de quinze minutes. Lina s'engage à préparer les diapositives avant mercredi, tandis qu'Omar réalisera la démonstration vendredi. Une répétition générale devra également être organisée pour finaliser le dispositif.",
+            "metadata": {
+                "model": "qwen3.5:4b-q4_K_M",
+                "strategie": "few-shot + prompt chaining",
+                "nombre_segments": 6,
+                "nombre_chunks": 1,
+                "nombre_decisions": 2,
+                "nombre_actions": 3,
+                "duree_s": 61.27,
+                "duree_totale_s": 61.27
+            },
+            "reunion": {
+                "titre": "Préparation d'une présentation",
+                "date": null,
+                "participants": [
+                    "Salma",
+                    "Omar",
+                    "Lina"
+                ]
+            }
+        },
+        "erreur": null
+    },
+    {
+        "id": "reunion_005",
+        "methode": "Baseline",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 28.88,
+        "rapport": {
+            "resume": "Le recrutement de deux stagiaires a été validé face à la contrainte de deux postes disponibles. Les entretiens sont confirmés pour mercredi.",
+            "decisions": [
+                "Recruter deux stagiaires.",
+                "Organiser les entretiens le mercredi."
+            ],
+            "actions": [
+                {
+                    "action": "Sélectionner les CV.",
+                    "responsable": "Amine",
+                    "echeance": "Lundi"
+                },
+                {
+                    "action": "Préparer les questions techniques.",
+                    "responsable": "Hassan",
+                    "echeance": null
+                },
+                {
+                    "action": "Informer les candidats retenus.",
+                    "responsable": null,
+                    "echeance": null
+                }
+            ]
+        },
+        "erreur": null
+    },
+    {
+        "id": "reunion_005",
+        "methode": "MeetInsight AI",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 51.52,
+        "rapport": {
+            "decisions": [
+                {
+                    "decision": "Recruter deux stagiaires.",
+                    "source_ids": [
+                        "S004"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S004",
+                            "intervenant": "Nadia",
+                            "texte": "Nous validons donc le recrutement de deux stagiaires."
+                        }
+                    ]
+                }
+            ],
+            "actions": [
+                {
+                    "action": "Sélectionner les CV.",
+                    "responsable": "Amine",
+                    "echeance": "Avant lundi",
+                    "source_ids": [
+                        "S005"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S005",
+                            "intervenant": "Amine",
+                            "texte": "Je sélectionnerai les CV avant lundi."
+                        }
+                    ]
+                },
+                {
+                    "action": "Préparer les questions techniques.",
+                    "responsable": "Hassan",
+                    "echeance": null,
+                    "source_ids": [
+                        "S006"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S006",
+                            "intervenant": "Hassan",
+                            "texte": "Je préparerai les questions techniques."
+                        }
+                    ]
+                },
+                {
+                    "action": "Organiser les entretiens le mercredi.",
+                    "responsable": null,
+                    "echeance": "Mercredi",
+                    "source_ids": [
+                        "S007"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S007",
+                            "intervenant": "Nadia",
+                            "texte": "Les entretiens auront lieu mercredi, c'est confirmé."
+                        }
+                    ]
+                },
+                {
+                    "action": "Informer les candidats retenus.",
+                    "responsable": null,
+                    "echeance": null,
+                    "source_ids": [
+                        "S008",
+                        "S009"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S008",
+                            "intervenant": "Amine",
+                            "texte": "Il faudra aussi informer les candidats retenus."
+                        },
+                        {
+                            "id": "S009",
+                            "intervenant": "Hassan",
+                            "texte": "Je ne peux pas encore confirmer qui s'en chargera."
+                        }
+                    ]
+                }
+            ],
+            "resume": "La réunion a confirmé la validation du recrutement de deux stagiaires face à une offre initiale de quatre postes, en raison d'une capacité limitée de deux embauches. Amine s'engage à sélectionner les candidats avant lundi et Hassan à préparer les questions techniques, tandis que Nadia a fixé les entretiens pour mercredi. Il reste à déterminer qui assurera l'informaton des candidats retenus.",
+            "metadata": {
+                "model": "qwen3.5:4b-q4_K_M",
+                "strategie": "few-shot + prompt chaining",
+                "nombre_segments": 9,
+                "nombre_chunks": 1,
+                "nombre_decisions": 1,
+                "nombre_actions": 4,
+                "duree_s": 51.52,
+                "duree_totale_s": 51.52
+            },
+            "reunion": {
+                "titre": "Recrutement de stagiaires",
+                "date": null,
+                "participants": [
+                    "Nadia",
+                    "Amine",
+                    "Hassan"
+                ]
+            }
+        },
+        "erreur": null
+    },
+    {
+        "id": "reunion_006",
+        "methode": "Baseline",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 27.72,
+        "rapport": {
+            "resume": "Des ralentissements sur le serveur interne, principalement le matin, ont été signalés. Une maintenance planifiée pour samedi a été validée afin d'éviter les perturbations des utilisateurs.",
+            "decisions": [
+                "Effectuer une maintenance du serveur le samedi."
+            ],
+            "actions": [
+                {
+                    "action": "Réaliser la sauvegarde complète.",
+                    "responsable": "Karim",
+                    "echeance": "Vendredi soir"
+                },
+                {
+                    "action": "Vérifier les journaux système.",
+                    "responsable": "Youssef",
+                    "echeance": "Avant jeudi"
+                },
+                {
+                    "action": "Informer les utilisateurs de la maintenance.",
+                    "responsable": "Rania",
+                    "echeance": "Avant vendredi"
+                }
+            ]
+        },
+        "erreur": null
+    },
+    {
+        "id": "reunion_006",
+        "methode": "MeetInsight AI",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 47.47,
+        "rapport": {
+            "decisions": [
+                {
+                    "decision": "Effectuer la maintenance le samedi.",
+                    "source_ids": [
+                        "S005"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S005",
+                            "intervenant": "Rania",
+                            "texte": "Nous validons la maintenance pour samedi."
+                        }
+                    ]
+                }
+            ],
+            "actions": [
+                {
+                    "action": "Réaliser la sauvegarde complète.",
+                    "responsable": "Karim",
+                    "echeance": "Vendredi soir",
+                    "source_ids": [
+                        "S006"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S006",
+                            "intervenant": "Karim",
+                            "texte": "Je réaliserai la sauvegarde complète vendredi soir."
+                        }
+                    ]
+                },
+                {
+                    "action": "Vérifier les journaux système.",
+                    "responsable": "Youssef",
+                    "echeance": "Avant jeudi",
+                    "source_ids": [
+                        "S007"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S007",
+                            "intervenant": "Youssef",
+                            "texte": "Je vérifierai les journaux système avant jeudi."
+                        }
+                    ]
+                },
+                {
+                    "action": "Informer les utilisateurs.",
+                    "responsable": "Rania",
+                    "echeance": "Avant vendredi",
+                    "source_ids": [
+                        "S008"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S008",
+                            "intervenant": "Rania",
+                            "texte": "Je vais informer les utilisateurs avant vendredi."
+                        }
+                    ]
+                }
+            ],
+            "resume": "La réunion a abordé les ralentissements du serveur interne, principalement signalés par les utilisateurs le matin, et validé l'arrêt de maintenance prévu pour samedi afin d'éviter toute perturbation. Les actions principales consisteront à réaliser la sauvegarde complète vendredi soir sous la responsabilité de Karim, vérifier les journaux système avant jeudi par Youssef, et informer les utilisateurs avant vendredi par Rania. Le remplacement du serveur a été évoqué comme une possibilité future, mais aucune décision définitive n'a été prise sur ce point.",
+            "metadata": {
+                "model": "qwen3.5:4b-q4_K_M",
+                "strategie": "few-shot + prompt chaining",
+                "nombre_segments": 9,
+                "nombre_chunks": 1,
+                "nombre_decisions": 1,
+                "nombre_actions": 3,
+                "duree_s": 47.47,
+                "duree_totale_s": 47.47
+            },
+            "reunion": {
+                "titre": "Maintenance du serveur interne",
+                "date": null,
+                "participants": [
+                    "Karim",
+                    "Rania",
+                    "Youssef"
+                ]
+            }
+        },
+        "erreur": null
+    },
+    {
+        "id": "reunion_009",
+        "methode": "Baseline",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 34.31,
+        "rapport": {
+            "resume": "Le budget initial du projet a été réduit de 50 000 à 40 000 dirhams grâce au report de l'achat des nouveaux équipements. Le tableau budgétaire sera mis à jour et le fournisseur contacté, tandis que la vérification des contrats existants est requise. Aucune décision n'a été prise concernant les formations.",
+            "decisions": [
+                "Réduire le budget du projet à 40 000 dirhams.",
+                "Reporter l'achat des nouveaux équipements."
+            ],
+            "actions": [
+                {
+                    "action": "Mettre à jour le tableau budgétaire.",
+                    "responsable": "Karim",
+                    "echeance": "Avant jeudi"
+                },
+                {
+                    "action": "Contacter le fournisseur.",
+                    "responsable": "Nadia",
+                    "echeance": "Vendredi"
+                },
+                {
+                    "action": "Vérifier les contrats existants.",
+                    "responsable": null,
+                    "echeance": null
+                }
+            ]
+        },
+        "erreur": null
+    },
+    {
+        "id": "reunion_009",
+        "methode": "MeetInsight AI",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 47.89,
+        "rapport": {
+            "decisions": [
+                {
+                    "decision": "Valider un budget de 40 000 dirhams.",
+                    "source_ids": [
+                        "S007"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S007",
+                            "intervenant": "Hassan",
+                            "texte": "Nous validons définitivement un budget de 40 000 dirhams."
+                        }
+                    ]
+                },
+                {
+                    "decision": "Reporter l'achat des nouveaux équipements.",
+                    "source_ids": [
+                        "S008"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S008",
+                            "intervenant": "Nadia",
+                            "texte": "Nous validons également le report de l'achat des équipements."
+                        }
+                    ]
+                }
+            ],
+            "actions": [
+                {
+                    "action": "Mettre à jour le tableau budgétaire.",
+                    "responsable": "Karim",
+                    "echeance": "Avant jeudi",
+                    "source_ids": [
+                        "S009"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S009",
+                            "intervenant": "Karim",
+                            "texte": "Je mettrai à jour le tableau budgétaire avant jeudi."
+                        }
+                    ]
+                },
+                {
+                    "action": "Contacter le fournisseur.",
+                    "responsable": "Nadia",
+                    "echeance": "Vendredi",
+                    "source_ids": [
+                        "S010"
+                    ],
+                    "sources": [
+                        {
+                            "id": "S010",
+                            "intervenant": "Nadia",
+                            "texte": "Je vais contacter le fournisseur vendredi."
+                        }
+                    ]
+                }
+            ],
+            "resume": "La réunion a validé définitivement un budget révisé de 40 000 dirhams pour le projet, en conséquence du report de l'achat des nouveaux équipements et après avoir rejeté les propositions initiales plus élevées. Les décisions finales incluent également la confirmation que les formations ne seront pas supprimées, tandis que le tableau budgétaire sera mis à jour avant jeudi par Karim et le fournisseur contacté vendredi par Nadia.",
+            "metadata": {
+                "model": "qwen3.5:4b-q4_K_M",
+                "strategie": "few-shot + prompt chaining",
+                "nombre_segments": 13,
+                "nombre_chunks": 1,
+                "nombre_decisions": 2,
+                "nombre_actions": 2,
+                "duree_s": 47.89,
+                "duree_totale_s": 47.89
+            },
+            "reunion": {
+                "titre": "Arbitrage budgétaire",
+                "date": null,
+                "participants": [
+                    "Hassan",
+                    "Nadia",
+                    "Karim"
+                ]
+            }
+        },
+        "erreur": null
+    },
+    {
+        "id": "reunion_010",
+        "methode": "Baseline",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 14.8,
+        "rapport": {
+            "resume": "La réunion a servi à partager des informations sur le projet en phase d'analyse, dont les résultats sont encourageants. Des pistes pour une nouvelle interface et un éventuel changement de calendrier ont été évoquées mais aucune décision n'a été prise.",
+            "decisions": [],
+            "actions": []
+        },
+        "erreur": null
+    },
+    {
+        "id": "reunion_010",
+        "methode": "MeetInsight AI",
+        "modele": "qwen3.5:4b-q4_K_M",
+        "succes": true,
+        "duree_s": 25.88,
+        "rapport": {
+            "decisions": [],
+            "actions": [],
+            "resume": "Cette réunion de partage d'informations a confirmé que le projet se situe actuellement en phase d'analyse avec des résultats préliminaires encourageants, tout en ouvrant la discussion sur l'envisagement d'une nouvelle interface et d'un calendrier potentiellement modifié. Aucune décision formelle n'a été prise concernant ces points ni aucune tâche n'a été attribuée lors de ce échange. La réunion s'est donc conclue sans action immédiate définie, laissant les sujets relatifs à l'interface et au calendrier ouverts pour une future discussion.",
+            "metadata": {
+                "model": "qwen3.5:4b-q4_K_M",
+                "strategie": "few-shot + prompt chaining",
+                "nombre_segments": 9,
+                "nombre_chunks": 1,
+                "nombre_decisions": 0,
+                "nombre_actions": 0,
+                "duree_s": 25.88,
+                "duree_totale_s": 25.88
+            },
+            "reunion": {
+                "titre": "Réunion d'information",
+                "date": null,
+                "participants": [
+                    "Imane",
+                    "Omar",
+                    "Lina"
+                ]
+            }
+        },
+        "erreur": null
+    }
+]

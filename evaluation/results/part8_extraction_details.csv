@@ -1,0 +1,21 @@
+﻿Réunion;Méthode;Catégorie;Références;Prédictions;TP;FP;FN;Responsables_corrects;Echeances_correctes;Sources_valides;Sources_pertinentes
+reunion_003;Baseline;decisions;1;1;1;0;0;0;0;0;0
+reunion_003;Baseline;actions;3;3;3;0;0;3;3;0;0
+reunion_003;MeetInsight AI;decisions;1;2;1;1;0;0;0;2;1
+reunion_003;MeetInsight AI;actions;3;3;3;0;0;3;3;3;3
+reunion_005;Baseline;decisions;2;2;2;0;0;0;0;0;0
+reunion_005;Baseline;actions;3;3;3;0;0;3;2;0;0
+reunion_005;MeetInsight AI;decisions;2;1;1;0;1;0;0;1;1
+reunion_005;MeetInsight AI;actions;3;4;3;1;0;3;3;4;3
+reunion_006;Baseline;decisions;1;1;1;0;0;0;0;0;0
+reunion_006;Baseline;actions;3;3;3;0;0;3;3;0;0
+reunion_006;MeetInsight AI;decisions;1;1;1;0;0;0;0;1;1
+reunion_006;MeetInsight AI;actions;3;3;3;0;0;3;3;3;3
+reunion_009;Baseline;decisions;2;2;2;0;0;0;0;0;0
+reunion_009;Baseline;actions;3;3;3;0;0;3;3;0;0
+reunion_009;MeetInsight AI;decisions;2;2;2;0;0;0;0;2;2
+reunion_009;MeetInsight AI;actions;3;2;2;0;1;2;2;2;2
+reunion_010;Baseline;decisions;0;0;0;0;0;0;0;0;0
+reunion_010;Baseline;actions;0;0;0;0;0;0;0;0;0
+reunion_010;MeetInsight AI;decisions;0;0;0;0;0;0;0;0;0
+reunion_010;MeetInsight AI;actions;0;0;0;0;0;0;0;0;0

@@ -1,0 +1,92 @@
+﻿id;methode;categorie;prediction_index;prediction;references_disponibles;sources;reference_match;source_ok
+reunion_003;Baseline;decisions;1;Préparer une présentation de quinze minutes.;1. Retenir une présentation de quinze minutes.;;1;
+reunion_003;Baseline;actions;1;Préparer les diapositives. | Responsable : Lina | Échéance : Avant mercredi;"1. Préparer les diapositives. | Responsable : Lina | Échéance : Avant mercredi
+2. Réaliser la démonstration. | Responsable : Omar | Échéance : Vendredi
+3. Prévoir une répétition générale. | Responsable : None | Échéance : None";;1;
+reunion_003;Baseline;actions;2;Réaliser la démonstration. | Responsable : Omar | Échéance : Vendredi;"1. Préparer les diapositives. | Responsable : Lina | Échéance : Avant mercredi
+2. Réaliser la démonstration. | Responsable : Omar | Échéance : Vendredi
+3. Prévoir une répétition générale. | Responsable : None | Échéance : None";;2;
+reunion_003;Baseline;actions;3;Prévoir une répétition générale. | Responsable : None | Échéance : None;"1. Préparer les diapositives. | Responsable : Lina | Échéance : Avant mercredi
+2. Réaliser la démonstration. | Responsable : Omar | Échéance : Vendredi
+3. Prévoir une répétition générale. | Responsable : None | Échéance : None";;3;
+reunion_003;MeetInsight AI;decisions;1;Préparer la présentation du projet.;1. Retenir une présentation de quinze minutes.;S001 - Salma : La présentation du projet doit être préparée.;0;0
+reunion_003;MeetInsight AI;decisions;2;Utiliser une durée de quinze minutes pour la présentation.;1. Retenir une présentation de quinze minutes.;S003 - Salma : D'accord, nous retenons une présentation de quinze minutes.;1;1
+reunion_003;MeetInsight AI;actions;1;Préparer les diapositives. | Responsable : Lina | Échéance : Avant mercredi;"1. Préparer les diapositives. | Responsable : Lina | Échéance : Avant mercredi
+2. Réaliser la démonstration. | Responsable : Omar | Échéance : Vendredi
+3. Prévoir une répétition générale. | Responsable : None | Échéance : None";S004 - Lina : Je préparerai les diapositives avant mercredi.;1;1
+reunion_003;MeetInsight AI;actions;2;Réaliser la démonstration. | Responsable : Omar | Échéance : Vendredi;"1. Préparer les diapositives. | Responsable : Lina | Échéance : Avant mercredi
+2. Réaliser la démonstration. | Responsable : Omar | Échéance : Vendredi
+3. Prévoir une répétition générale. | Responsable : None | Échéance : None";S005 - Omar : Je réaliserai la démonstration vendredi.;2;1
+reunion_003;MeetInsight AI;actions;3;Prévoir une répétition générale. | Responsable : None | Échéance : None;"1. Préparer les diapositives. | Responsable : Lina | Échéance : Avant mercredi
+2. Réaliser la démonstration. | Responsable : Omar | Échéance : Vendredi
+3. Prévoir une répétition générale. | Responsable : None | Échéance : None";S006 - Salma : Il faudra également prévoir une répétition générale.;3;1
+reunion_005;Baseline;decisions;1;Recruter deux stagiaires.;"1. Recruter deux stagiaires.
+2. Organiser les entretiens mercredi.";;1;
+reunion_005;Baseline;decisions;2;Organiser les entretiens le mercredi.;"1. Recruter deux stagiaires.
+2. Organiser les entretiens mercredi.";;2;
+reunion_005;Baseline;actions;1;Sélectionner les CV. | Responsable : Amine | Échéance : Lundi;"1. Sélectionner les CV. | Responsable : Amine | Échéance : Avant lundi
+2. Préparer les questions techniques. | Responsable : Hassan | Échéance : None
+3. Informer les candidats retenus. | Responsable : None | Échéance : None";;1;
+reunion_005;Baseline;actions;2;Préparer les questions techniques. | Responsable : Hassan | Échéance : None;"1. Sélectionner les CV. | Responsable : Amine | Échéance : Avant lundi
+2. Préparer les questions techniques. | Responsable : Hassan | Échéance : None
+3. Informer les candidats retenus. | Responsable : None | Échéance : None";;2;
+reunion_005;Baseline;actions;3;Informer les candidats retenus. | Responsable : None | Échéance : None;"1. Sélectionner les CV. | Responsable : Amine | Échéance : Avant lundi
+2. Préparer les questions techniques. | Responsable : Hassan | Échéance : None
+3. Informer les candidats retenus. | Responsable : None | Échéance : None";;3;
+reunion_005;MeetInsight AI;decisions;1;Recruter deux stagiaires.;"1. Recruter deux stagiaires.
+2. Organiser les entretiens mercredi.";S004 - Nadia : Nous validons donc le recrutement de deux stagiaires.;1;1
+reunion_005;MeetInsight AI;actions;1;Sélectionner les CV. | Responsable : Amine | Échéance : Avant lundi;"1. Sélectionner les CV. | Responsable : Amine | Échéance : Avant lundi
+2. Préparer les questions techniques. | Responsable : Hassan | Échéance : None
+3. Informer les candidats retenus. | Responsable : None | Échéance : None";S005 - Amine : Je sélectionnerai les CV avant lundi.;1;1
+reunion_005;MeetInsight AI;actions;2;Préparer les questions techniques. | Responsable : Hassan | Échéance : None;"1. Sélectionner les CV. | Responsable : Amine | Échéance : Avant lundi
+2. Préparer les questions techniques. | Responsable : Hassan | Échéance : None
+3. Informer les candidats retenus. | Responsable : None | Échéance : None";S006 - Hassan : Je préparerai les questions techniques.;2;1
+reunion_005;MeetInsight AI;actions;3;Organiser les entretiens le mercredi. | Responsable : None | Échéance : Mercredi;"1. Sélectionner les CV. | Responsable : Amine | Échéance : Avant lundi
+2. Préparer les questions techniques. | Responsable : Hassan | Échéance : None
+3. Informer les candidats retenus. | Responsable : None | Échéance : None";S007 - Nadia : Les entretiens auront lieu mercredi, c'est confirmé.;0;0
+reunion_005;MeetInsight AI;actions;4;Informer les candidats retenus. | Responsable : None | Échéance : None;"1. Sélectionner les CV. | Responsable : Amine | Échéance : Avant lundi
+2. Préparer les questions techniques. | Responsable : Hassan | Échéance : None
+3. Informer les candidats retenus. | Responsable : None | Échéance : None";S008 - Amine : Il faudra aussi informer les candidats retenus. | S009 - Hassan : Je ne peux pas encore confirmer qui s'en chargera.;3;1
+reunion_006;Baseline;decisions;1;Effectuer une maintenance du serveur le samedi.;1. Effectuer la maintenance du serveur samedi.;;1;
+reunion_006;Baseline;actions;1;Réaliser la sauvegarde complète. | Responsable : Karim | Échéance : Vendredi soir;"1. Réaliser la sauvegarde complète. | Responsable : Karim | Échéance : Vendredi soir
+2. Vérifier les journaux système. | Responsable : Youssef | Échéance : Avant jeudi
+3. Informer les utilisateurs. | Responsable : Rania | Échéance : Avant vendredi";;1;
+reunion_006;Baseline;actions;2;Vérifier les journaux système. | Responsable : Youssef | Échéance : Avant jeudi;"1. Réaliser la sauvegarde complète. | Responsable : Karim | Échéance : Vendredi soir
+2. Vérifier les journaux système. | Responsable : Youssef | Échéance : Avant jeudi
+3. Informer les utilisateurs. | Responsable : Rania | Échéance : Avant vendredi";;2;
+reunion_006;Baseline;actions;3;Informer les utilisateurs de la maintenance. | Responsable : Rania | Échéance : Avant vendredi;"1. Réaliser la sauvegarde complète. | Responsable : Karim | Échéance : Vendredi soir
+2. Vérifier les journaux système. | Responsable : Youssef | Échéance : Avant jeudi
+3. Informer les utilisateurs. | Responsable : Rania | Échéance : Avant vendredi";;3;
+reunion_006;MeetInsight AI;decisions;1;Effectuer la maintenance le samedi.;1. Effectuer la maintenance du serveur samedi.;S005 - Rania : Nous validons la maintenance pour samedi.;1;1
+reunion_006;MeetInsight AI;actions;1;Réaliser la sauvegarde complète. | Responsable : Karim | Échéance : Vendredi soir;"1. Réaliser la sauvegarde complète. | Responsable : Karim | Échéance : Vendredi soir
+2. Vérifier les journaux système. | Responsable : Youssef | Échéance : Avant jeudi
+3. Informer les utilisateurs. | Responsable : Rania | Échéance : Avant vendredi";S006 - Karim : Je réaliserai la sauvegarde complète vendredi soir.;1;1
+reunion_006;MeetInsight AI;actions;2;Vérifier les journaux système. | Responsable : Youssef | Échéance : Avant jeudi;"1. Réaliser la sauvegarde complète. | Responsable : Karim | Échéance : Vendredi soir
+2. Vérifier les journaux système. | Responsable : Youssef | Échéance : Avant jeudi
+3. Informer les utilisateurs. | Responsable : Rania | Échéance : Avant vendredi";S007 - Youssef : Je vérifierai les journaux système avant jeudi.;2;1
+reunion_006;MeetInsight AI;actions;3;Informer les utilisateurs. | Responsable : Rania | Échéance : Avant vendredi;"1. Réaliser la sauvegarde complète. | Responsable : Karim | Échéance : Vendredi soir
+2. Vérifier les journaux système. | Responsable : Youssef | Échéance : Avant jeudi
+3. Informer les utilisateurs. | Responsable : Rania | Échéance : Avant vendredi";S008 - Rania : Je vais informer les utilisateurs avant vendredi.;3;1
+reunion_009;Baseline;decisions;1;Réduire le budget du projet à 40 000 dirhams.;"1. Fixer le budget à 40 000 dirhams.
+2. Reporter l'achat des nouveaux équipements.";;1;
+reunion_009;Baseline;decisions;2;Reporter l'achat des nouveaux équipements.;"1. Fixer le budget à 40 000 dirhams.
+2. Reporter l'achat des nouveaux équipements.";;2;
+reunion_009;Baseline;actions;1;Mettre à jour le tableau budgétaire. | Responsable : Karim | Échéance : Avant jeudi;"1. Mettre à jour le tableau budgétaire. | Responsable : Karim | Échéance : Avant jeudi
+2. Contacter le fournisseur. | Responsable : Nadia | Échéance : Vendredi
+3. Vérifier les contrats existants. | Responsable : None | Échéance : None";;1;
+reunion_009;Baseline;actions;2;Contacter le fournisseur. | Responsable : Nadia | Échéance : Vendredi;"1. Mettre à jour le tableau budgétaire. | Responsable : Karim | Échéance : Avant jeudi
+2. Contacter le fournisseur. | Responsable : Nadia | Échéance : Vendredi
+3. Vérifier les contrats existants. | Responsable : None | Échéance : None";;2;
+reunion_009;Baseline;actions;3;Vérifier les contrats existants. | Responsable : None | Échéance : None;"1. Mettre à jour le tableau budgétaire. | Responsable : Karim | Échéance : Avant jeudi
+2. Contacter le fournisseur. | Responsable : Nadia | Échéance : Vendredi
+3. Vérifier les contrats existants. | Responsable : None | Échéance : None";;3;
+reunion_009;MeetInsight AI;decisions;1;Valider un budget de 40 000 dirhams.;"1. Fixer le budget à 40 000 dirhams.
+2. Reporter l'achat des nouveaux équipements.";S007 - Hassan : Nous validons définitivement un budget de 40 000 dirhams.;1;1
+reunion_009;MeetInsight AI;decisions;2;Reporter l'achat des nouveaux équipements.;"1. Fixer le budget à 40 000 dirhams.
+2. Reporter l'achat des nouveaux équipements.";S008 - Nadia : Nous validons également le report de l'achat des équipements.;2;1
+reunion_009;MeetInsight AI;actions;1;Mettre à jour le tableau budgétaire. | Responsable : Karim | Échéance : Avant jeudi;"1. Mettre à jour le tableau budgétaire. | Responsable : Karim | Échéance : Avant jeudi
+2. Contacter le fournisseur. | Responsable : Nadia | Échéance : Vendredi
+3. Vérifier les contrats existants. | Responsable : None | Échéance : None";S009 - Karim : Je mettrai à jour le tableau budgétaire avant jeudi.;1;1
+reunion_009;MeetInsight AI;actions;2;Contacter le fournisseur. | Responsable : Nadia | Échéance : Vendredi;"1. Mettre à jour le tableau budgétaire. | Responsable : Karim | Échéance : Avant jeudi
+2. Contacter le fournisseur. | Responsable : Nadia | Échéance : Vendredi
+3. Vérifier les contrats existants. | Responsable : None | Échéance : None";S010 - Nadia : Je vais contacter le fournisseur vendredi.;2;1
